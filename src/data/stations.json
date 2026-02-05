@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Qoray Mobility - Marina",
+    "type": "EV",
+    "location": { "lat": 6.4550, "lng": 3.3942 },
+    "address": "20 Marina Road, Lagos Island, Lagos",
+    "status": "Operational",
+    "agentAvailable": true
+  },
+  {
+    "id": 2,
+    "name": "Qoray Mobility - Adeola Odeku",
+    "type": "EV",
+    "location": { "lat": 6.4290, "lng": 3.4250 },
+    "address": "300 Adeola Odeku, Victoria Island, Lagos",
+    "status": "Operational",
+    "agentAvailable": true
+  },
+  {
+    "id": 3,
+    "name": "SAGLEV - Mega Plaza",
+    "type": "EV",
+    "location": { "lat": 6.4296, "lng": 3.4180 },
+    "address": "Mega Plaza Car Park, Victoria Island, Lagos",
+    "status": "Operational",
+    "agentAvailable": true
+  },
+  {
+    "id": 4,
+    "name": "NIPCO CNG - Airport Road",
+    "type": "CNG",
+    "location": { "lat": 9.0065, "lng": 7.3712 },
+    "address": "Airport Road, Abuja",
+    "status": "Operational",
+    "agentAvailable": false
+  },
+  {
+    "id": 5,
+    "name": "NIPCO CNG - Kubwa",
+    "type": "CNG",
+    "location": { "lat": 9.1538, "lng": 7.3228 },
+    "address": "Kubwa Expressway, Abuja",
+    "status": "Operational",
+    "agentAvailable": true
+  },
+  {
+    "id": 6,
+    "name": "Green Gas LNG Station",
+    "type": "LNG",
+    "location": { "lat": 6.6439, "lng": 3.3452 },
+    "address": "Ibafo, Lagos-Ibadan Expressway, Ogun",
+    "status": "Operational",
+    "agentAvailable": false
+  },
+  {
+    "id": 7,
+    "name": "NIPCO CNG - Agidingbi",
+    "type": "CNG",
+    "location": { "lat": 6.6180, "lng": 3.3570 },
+    "address": "Agidingbi (by Cadbury), Ikeja, Lagos",
+    "status": "Operational",
+    "agentAvailable": true
+  },
+  {
+    "id": 8,
+    "name": "Sheraton Hotel EV Station",
+    "type": "EV",
+    "location": { "lat": 6.5746, "lng": 3.3619 },
+    "address": "30 Mobolaji Bank Anthony Way, Ikeja, Lagos",
+    "status": "Maintenance",
+    "agentAvailable": false
+  },
+  {
+    "id": 9,
+    "name": "UNILAG Solar EV Station",
+    "type": "EV",
+    "location": { "lat": 6.5170, "lng": 3.3970 },
+    "address": "University of Lagos, Akoka, Yaba",
+    "status": "Operational",
+    "agentAvailable": false
+  },
+  {
+    "id": 10,
+    "name": "A.Y.M Shafa CNG",
+    "type": "CNG",
+    "location": { "lat": 9.0830, "lng": 7.4560 },
+    "address": "Mabushi, Abuja",
+    "status": "Operational",
+    "agentAvailable": true
+  },
+  {
+    "id": 11,
+    "name": "Bovas CNG - Idimu",
+    "type": "CNG",
+    "location": { "lat": 6.5780, "lng": 3.2840 },
+    "address": "Idimu Road, Lagos",
+    "status": "Operational",
+    "agentAvailable": true
+  },
+  {
+    "id": 12,
+    "name": "Port Harcourt EV Spot",
+    "type": "EV",
+    "location": { "lat": 4.8156, "lng": 7.0498 },
+    "address": "GRA Phase 2, Port Harcourt",
+    "status": "Operational",
+    "agentAvailable": true
+  },
+  {
+    "id": 13,
+    "name": "NIPCO CNG - Benin",
+    "type": "CNG",
+    "location": { "lat": 6.3350, "lng": 5.6037 },
+    "address": "Sapele Road, Benin City, Edo",
+    "status": "Operational",
+    "agentAvailable": false
+  },
+  {
+    "id": 14,
+    "name": "NIPCO CNG - Warri",
+    "type": "CNG",
+    "location": { "lat": 5.5544, "lng": 5.7932 },
+    "address": "Warri-Sapele Road, Delta",
+    "status": "Operational",
+    "agentAvailable": true
+  },
+  {
+    "id": 15,
+    "name": "Jabi Lake Mall EV",
+    "type": "EV",
+    "location": { "lat": 9.0765, "lng": 7.4172 },
+    "address": "Jabi Lake Mall, Abuja",
+    "status": "Operational",
+    "agentAvailable": true
+  }
+]
